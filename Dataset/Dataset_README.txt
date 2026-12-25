@@ -3,22 +3,6 @@ Rathore AS, Jain S, Mehta NK, Raghava GPS. A PLM-based method for predicting
 protein ion channel modulators for drug discovery and safety evaluation.
 Protein Science. 2026;35(7):e70689. https://doi.org/10.1002/pro.70689
 
-CONTENTS
---------
-Eight CSV files, one per channel class and partition, each with three columns:
-
-  SeqID     identifier ("Pseq_<class>_tr/te_N" = modulator, "Nontoxic_tr/teN" = non-modulator)
-  Sequence  protein sequence, standard 20 amino acids only
-  Label     1 = ion channel modulator, 0 = non-modulator
-
-  na_train.csv       512 positive   1643 negative   2155 total
-  na_test.csv        128 positive    411 negative    539 total
-  k_train.csv        433 positive   1643 negative   2076 total
-  k_test.csv         109 positive    411 negative    520 total
-  ca_train.csv       294 positive   1643 negative   1937 total
-  ca_test.csv         74 positive    411 negative    485 total
-  other_train.csv    403 positive   1643 negative   2046 total
-  other_test.csv     101 positive    411 negative    512 total
 
 Totals per channel class (train + independent):
 
